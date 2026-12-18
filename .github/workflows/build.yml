@@ -18,7 +18,7 @@ jobs:
       - uses: nttld/setup-ndk@v1
         id: ndk
         with:
-          ndk-version: r30
+          ndk-version: r28c
 
       - name: Build and package
         run: |
